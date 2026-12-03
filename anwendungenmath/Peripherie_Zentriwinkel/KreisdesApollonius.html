@@ -7,7 +7,10 @@
 <meta name="Description" CONTENT="Der Kreis des Apollonius">
 <title>Der Kreis des Apollonius</title>
 <link rel="stylesheet" href="/css/mathematik.css" TYPE="text/css">
-<script src="kreisApollonius_min.js"></script>
+<script src="kreisApolloniusmin.js"></script>
+<style>
+canvas {width:100%;height:auto;min-width:308px;max-width:400px}
+</style>
 </head>
 
 <body>
@@ -52,20 +55,22 @@ Alternativ können Sie auch mit 'Step' die Position von C1 (bzw. C bei angekreuz
 
 <div class="colgroup-2">
   <div class="col" id="containercanvas">
-       <canvas id="myCanvas">Ihr Browser kann kein Canvas!</canvas>
+     <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div> 
   <div class="col">
    <ul>
-    <li>Verhältnis AC : BC = b : a = <span id="b_zu_a">   </span></li>
-	<li><span style="color:red">Verhältnis AT<sub>1</sub> : BT<sub>1</sub> = </span><span id="AT1_zu_BT1">   </span></li>
-    <li><span style="color:red">Verhältnis AT<sub>2</sub> : BT<sub>2</sub> = </span><span id="AT2_zu_BT2">   </span></li>
-    <li><span style="color:green">Verhältnis AC<sub>1</sub> : BC<sub>1</sub> = </span><span id="AC1_zu_BC1">   </span></li>
-	<li><label><input id="VarC1" type="radio" name="C1C"> Position Punkt C1 verändern</label></li>
-	<li><label><input id="VarC" type="radio" name="C1C"> Position Punkt C verändern</label></li>
-    <li><input type="button" value="Step" onclick="dostep()"></li>
+    <li>Verhältnis AC : BC = b : a = <span id="b_zu_a">   </span>
+	<li><span style="color:red">Verhältnis AT<sub>1</sub> : BT<sub>1</sub> = </span><span id="AT1_zu_BT1"></span>
+    <li><span style="color:red">Verhältnis AT<sub>2</sub> : BT<sub>2</sub> = </span><span id="AT2_zu_BT2"></span>
+    <li><span style="color:green">Verhältnis AC<sub>1</sub> : BC<sub>1</sub> = </span><span id="AC1_zu_BC1"></span>
+	<li><label><input id="VarC1" type="radio" name="C1C"> Position Punkt C1 verändern</label>
+	<li><label><input id="VarC" type="radio" name="C1C"> Position Punkt C verändern</label>
+    <li><input type="button" value="Step" onclick="dostep()">
    </ul>	
   </div>     
 </div>	   
+
+<p><a href="./">Zu Peripherie- und Zentriwinkel</a></p>
 
 <!-- EOF: CONTENT -->
 
