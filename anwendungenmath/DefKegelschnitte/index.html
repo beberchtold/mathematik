@@ -7,11 +7,10 @@
 <meta NAME="Description" CONTENT="Brennpunktsdefinitionen der Kegelschnitte">
 <TITLE>Brennpunktsdefinitionen der Kegelschnitte</title>
 <LINK REL="stylesheet" HREF="/css/mathematik.css" TYPE="text/css">
-<script src="kegelschnitte_min.js"></script>
+<script src="kegelschnittemin.js"></script>
 <style>
 input[type="button"] {width:5em;margin:0px 20px 10px 0px}
-div.a{width:50%;min-width:310px;max-width:600px;margin-right:20px;float:left}
-@media(width<590px) {div.a{width:100%}}
+canvas {width:100%;height:auto;min-width:308px;max-width:400px}
 </style>
 </head>
 
@@ -41,19 +40,19 @@ Für die Parabel gilt dann: Radius des Kreises um F = d(C,l)<br>
 Für Ellipse und Hyperbel gilt: Radius des Kreises um F1 = <span class="ol">CA</span>, Radius des Kreises um F2 = <span class="ol">CB</span><br>
 So 'konstruieren' Sie die blauen Kegelschnittpunkte.</p>
 
-<div class="a" id="containercanvas">
-  <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>	   
-</div>
-<div>
-  <ul>
-    <li><input id="1" type="button" value="Ellipse" onclick="button1()">
+<div class="colgroup-2">
+  <div class="col" id="containercanvas">
+      <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>	   
+  </div>
+  <div>
+    <ul>
+      <li><input id="1" type="button" value="Ellipse" onclick="button1()">
         <input id="2" type="button" value="Parabel" onclick="button2()">
-         <input id="3" type="button" style="width:6em;margin-right:0px" value="Hyperbel" onclick="button3()"></li>	
-    <li><input type="button" value="Step" onclick="dostep()"></li>
-  </ul>
+        <input id="3" type="button" style="width:6em;margin-right:0px" value="Hyperbel" onclick="button3()">	
+      <li><input type="button" value="Step" onclick="dostep()">
+    </ul>
+  </div>
 </div>
-
-<div style="clear:both"></div>
 
 <!-- EOF: CONTENT -->
 
