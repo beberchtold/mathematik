@@ -8,11 +8,10 @@
 <meta name="description" content="Sinus, Cosinus und Tangens eines Winkels">
 <meta name="keywords" content="Mathematik, Trigonometrie, Sinus, Cosinus, Tangens">
 <LINK REL="stylesheet" HREF="/css/mathematik.css" TYPE="text/css">
-<script src="trigFkt_min.js"></script>
+<script src="trigFktmin.js"></script>
 <style>
 input[type="button"] {width:5.4em;margin:0px 15px 5px 0px}
-div.a{width:50%;min-width:310px;max-width:600px;margin-right:20px;float:left}
-@media(width<590px) {div.a{width:100%}}
+canvas {width:100%;height:auto;min-width:308px;max-width:450px}
 </style>
 </head>
 
@@ -35,21 +34,21 @@ linken Teil (Einheitskreis) lässt sich der voreingestellte Winkel durch Ziehen 
 Alternativ können Sie auch durch Klicken auf 'Step' den Winkel schrittweise verändern.<br> 
 Die gleichfarbig gekennzeichneten Strecken bzw. Kreisbogen sind jeweils gleich lang.</p>
 
-<div class="a" id="containercanvas">
+<div class="colgroup-2">
+  <div class="col">
     <canvas id="myCanvas" width="400" height="240">Ihr Browser kann kein Canvas!</canvas>
-</div>
-
-<div>
-  <ul>
-    <li><input id="1" type="button" style="width:4.2em" value="Sinus" onclick="button1()">
+  </div>
+  <div>
+    <ul>
+      <li><input id="1" type="button" style="width:4.2em" value="Sinus" onclick="button1()">
         <input id="2" type="button" value="Cosinus" onclick="button2()">
-        <input id="3" type="button" value="Tangens" onclick="button3()"></li>
-    <li><span style="color:red">Winkel = </span><span id="phi">   </span>°</li>
-    <li><span style="color:blue">Funktionswert = </span><span id="res">   </span></li>	
-    <li><input type="button" value="Step" onclick="dostep()"></li>
-  </ul>	
+        <input id="3" type="button" value="Tangens" onclick="button3()">
+      <li><span style="color:red">Winkel = </span><span id="phi">   </span>°
+      <li><span style="color:blue">Funktionswert = </span><span id="res">   </span>	
+      <li><input type="button" value="Step" onclick="dostep()">
+    </ul>	
+  </div>
 </div>
-<div style="clear:both"></div>
 
 <p>Weiterführende Infos: <a href="../ZusammengesetzteTrigFunktionen/">Zusammengesetzte trig. Funktionen</a></p>
 
