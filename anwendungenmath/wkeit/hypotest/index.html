@@ -8,8 +8,11 @@
 <meta name="author" content="B.Berchtold">
 <title>Testen von Hypothesen</title>
 <link rel="stylesheet" href="/css/mathematik.css" TYPE="text/css">
-<script src="hypotest_min.js"></script>
-<style>input[type=number] {width:2.6em}</style>
+<script src="hypotestmin.js"></script>
+<style>
+input[type=number] {width:2.6em}
+canvas {width:100%;height:auto;min-width:308px;max-width:450px}
+</style>
 </head>
 
 <body>
@@ -50,12 +53,11 @@
   <p>Im unteren Grafikfenster wird der <strong>Beta-Fehler</strong> (Fehler 2. Art) in Abhängigkeit von p dargestellt.</p>
 
 <div class="colgroup-2">
-  <div class="col" id="containercanvas">
-     <canvas id="myCanvas">Ihr Browser kann kein Canvas!</canvas>
+  <div class="col">
+     <canvas id="myCanvas" width="400" height="200">Ihr Browser kann kein Canvas!</canvas>
 	 <br><br>
-	 <canvas id="myCanvas2">Ihr Browser kann kein Canvas!</canvas>
+	 <canvas id="myCanvas2" width="400" height="200">Ihr Browser kann kein Canvas!</canvas>
   </div>
-  
   <div class="col">
    <br>
    <ul>
