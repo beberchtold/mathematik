@@ -7,7 +7,10 @@
 <meta name="Description" content="Simulation der Kette mit html5 und JavaScript">
 <title>Simulation der Kette</title>
 <link rel="stylesheet" href="/css/mathematik.css" TYPE="text/css">
-<script src="kettenlinie_min.js"></script>
+<script src="kettenliniemin.js"></script>
+<style>
+canvas {width:100%;height:auto;min-width:308px;max-width:400px}
+</style>
 </head>
 
 <body>
@@ -23,8 +26,8 @@
 <h1>Simulation der Kette</h1> 
 
 <div class="colgroup-2">
-  <div class="col" id="containercanvas">
-    <canvas id="myCanvas">Ihr Browser kann kein Canvas!</canvas>
+  <div class="col">
+    <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div>
   <div class="col">
   <P>Man kann die beiden Aufhängepunkte mit der Maus verändern.<br>
@@ -39,7 +42,7 @@
   <p><IMG height=63 width=390 src="img/Glsystem.png" alt="Gleichung"></p>
   <p>x1=<span id="x1txt"> </span>&nbsp;&nbsp;&nbsp; y1=<span id="y1txt"> </span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   x2=<span id="x2txt"> </span>&nbsp;&nbsp;&nbsp; y2=<span id="y2txt"> </span></p>
-  <p>Lösung: 
+  <p><strong>Lösung:</strong> 
    b=<span id="btxt"> </span>&nbsp;&nbsp;&nbsp; k=<span id="ktxt"> </span></p>
   </div>       
 </div>	   
