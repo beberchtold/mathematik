@@ -10,7 +10,7 @@
 <script src="lissajous_min.js"></script>
 <style>
 input[type="button"] {margin-bottom:5px;margin-right:12px;}
-canvas {width:100%;height:auto;min-width:308px;max-width:500px}
+canvas {width:100%;height:auto;min-width:308px;max-width:450px}
 </style>
 </head>
 
@@ -32,23 +32,19 @@ canvas {width:100%;height:auto;min-width:308px;max-width:500px}
   </div>
   <div class="col">
    <ul>
-    <li>a&nbsp;=&nbsp;<span id="A"></span>,&nbsp;b&nbsp;=&nbsp;<span id="B"></span>,&nbsp;k&nbsp;=&nbsp;<span id="K"></span></li>
+    <li>a&nbsp;=&nbsp;<span id="A"></span>,&nbsp;b&nbsp;=&nbsp;<span id="B"></span>,&nbsp;k&nbsp;=&nbsp;<span id="K"></span>
 	<li><input id="b1" type="button" value="Step" onclick="dostep()">
 	  <input id="RUN" type="button" value="Run" onclick="run()">
-	</li>
     <li><input id="b2" type="button" value="a+" onclick="change_a()">
 	  <input id="b18" type="button" value="a-" onclick="change_aminus()">
 	  <input id="b3" type="button" value="b+" onclick="change_b()">
 	  <input id="b19" type="button" value="b-" onclick="change_bminus()">
-	</li>
 	<li><input id="b4" type="button" value="k+" onclick="change_k()">
 	  <input id="b20" type="button" value="k-" onclick="change_kminus()">
 	  <input id="b5" type="button" value="k+10" onclick="change_k10()">
-	  <input id="b6" type="button" value="k=1" onclick="benutzer1()">
-	</li>	
+	  <input id="b6" type="button" value="k=1" onclick="benutzer1()">	
     <li><input type="button" value="Save" onclick="save()">
 	  <input id="b17" type="button" value="Load" onclick="load()">
-	</li>
    </ul>
    </div>
 </div>
@@ -64,7 +60,7 @@ canvas {width:100%;height:auto;min-width:308px;max-width:500px}
 	  <input id="b14" type="button" value="F8" onclick="F8()">
 	  <input id="b15" type="button" value="F9" onclick="F9()">
 	  <input id="b16" type="button" value="F10" onclick="F10()">
-    </li>
+    
    </ul>
 <p>'Step' zeichnet Zufallsfigur mit Zufallsfarbe, 'Run/Stop' erzeugt permanent Zufallsfiguren.<br> 
 Klick auf 'a+', 'b+', 'k+' erhöht den betreffenden Wert um 1 und zeichnet die dazugehörige Figur in der aktuellen Farbe.<br>
