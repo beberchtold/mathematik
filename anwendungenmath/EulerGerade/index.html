@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="de">
-<HEAD>
+<head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="text-scale" content="scale">
 <meta NAME="Description" content="Eulersche Gerade, Schwerpunkt, Umkreismittelpunkt und Höhenschnittpunkt eines Dreiecks">
 <TITLE>Eulersche Gerade</title>
 <LINK REL="stylesheet" HREF="/css/mathematik.css" TYPE="text/css">
-<script src="EulerGerade_min.js"></script>
-</HEAD>
+<script src="EulerGerademin.js"></script>
+<style>
+canvas {width:100%;height:auto;min-width:308px;max-width:400px}
+</style>
+</head>
 
 <body>
 <div class="page">
@@ -30,19 +33,17 @@ Die drei Punkte M, S und H liegen auf einer Geraden, der sog. Eulerschen Geraden
 <br>
 	
 <div class="colgroup-2">
-  <div class="col" id="containercanvas">
-       <canvas id="myCanvas">Ihr Browser kann kein Canvas!</canvas>
+  <div class="col">
+       <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div>
-
   <div class="col">
    <ul>
-	<li><label><input id="VarC" type="radio" name="CB"> Position Punkt C verändern</label></li>
-	<li><label><input id="VarB" type="radio" name="CB"> Position Punkt B verändern</label></li>
-    <li><input type="button" value="Step" onclick="dostep()"></li>
-	<li><input type="button" value="Reset" onclick="reset()"> stellt Anfangszustand her.</li>
+	<li><label><input id="VarC" type="radio" name="CB"> Position Punkt C verändern</label>
+	<li><label><input id="VarB" type="radio" name="CB"> Position Punkt B verändern</label>
+    <li><input type="button" value="Step" onclick="dostep()">
+	<li><input type="button" value="Reset" onclick="reset()"> stellt Anfangszustand her.
    </ul>
-  </div>
-	
+  </div>	
 </div>	   
 
 <p><strong>Schwerpunkt S des Dreiecks</strong><br>
