@@ -13,7 +13,7 @@
 <script src="problems_xmin.js"></script>
 <script src="/script/infos.js" defer></script>
 <style>
-input[type="button"]{min-width:41px;margin:3px 10px 3px 0px}
+input[type="button"]{min-width:41px;margin:5px 10px 5px 0px}
 input.a[type="button"]{min-width:4.2em;margin-right:20px}
 select{width:3.8em;height:1.4em}
 li.a{padding:2px 0px 2px 2px}
@@ -48,7 +48,7 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 
 <div class="colgroup-2">
   <div class="col">
-    <span id="message" class="mess"></span>
+    <p><span id="message" class="mess"></span>
 	<label><select id="wahl" onchange="problem(this[selectedIndex].index)">
         <option>Nr</option>
 	    <option>1</option>
@@ -60,8 +60,8 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 	    <option>7</option>
 	    <option>8</option>
 	    <option>9</option>
-      </select></label>
-    <canvas style="margin-top:10px" id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
+      </select></label></p>
+    <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div>
   
   <div class="col">
