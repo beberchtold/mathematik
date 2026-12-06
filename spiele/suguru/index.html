@@ -18,7 +18,9 @@
 <script src="diff7.js"></script>
 <script src="input_output.js"></script>
 <link rel="stylesheet" href="suguru.css">
-<style>a.h {display:inline-block;height:44px}</style>
+<style>
+a.h {display:inline-block;height:44px}
+</style>
 </head>
 <body onload="init()">
 <div class="page">
@@ -44,10 +46,12 @@ Die Eingabe erfolgt dann mit kleinerem Font und Sie können - falls nötig - mit
 </span> wieder zu dieser Eingabe zurückkehren.<br>
 Die meisten Rätsel sind Probleme der Suguru.apk (s. <a href="/links.html">Externe Links</a>) von Aliaksandr Uvarau.<br> 
 Der Lösungsalgorithmus (kein Backtracking) ist von Dirk Kok mit Ergänzungen von B.Berchtold. In 'Exception' finden Sie Rätsel, die mit 
-dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setzung benötigen.
-</p>
+dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setzung benötigen.</p>
 <input type="button" id="infobutton" class="infobut" value="Info nicht mehr anzeigen" onclick="hideinfo()">
-<br> <br>
+<br><br>
+
+<div class="colgroup-2">
+  <div class="col" id="Breitetable">
     <label><select id="difficulty" title="Schwierigkeit">
 		<option value="1">Beginner</option>
 		<option value="2">Easy</option>
@@ -58,23 +62,18 @@ dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setz
 		<option value="7">Exception</option>
 		<option value="8">New</option>
 	</select></label>
-	<button id="previousButton" title="vorherige Nr" style="margin-left:18px;" onclick="Levelminus()">Nr - </button>
+	<button id="previousButton" title="vorherige Nr" style="margin-left:15px;" onclick="Levelminus()">Nr - </button>
 	<button id="nextButton" title="nächste Nr" style="margin-left:8px;margin-right:10px" onclick="Levelplus()">Nr + </button>
-	<label> Goto <input type="number" id="gotoNr" min="1" max="1000" value="" onchange="gotonr()"></label><br>			
+	<label>Goto <input type="number" id="gotoNr" min="1" max="1000" value="" onchange="gotonr()"></label>
 	<br>	
 	<span id="wintext"></span>
-	<div id="solve">
-	   <button id="SF" title="Kleines Font bei Eingabe" onclick="changeSF()"> &#9998; </button>
-	   <button id="backButton" title="einen Schritt zurück" onclick="back()"><strong> &cularr; </strong></button>
-	   <button style="margin-left:30px" id="solveButton" title="Computer versucht, Rätsel zu lösen" onclick="solvequick()">Solve</button>
-	   <button style="margin-left:10px" id="stepButton" title="Computer löst Rätsel schrittweise" onclick="stepButtonclicked()">Step</button>
-	   <button id="reloadButton" style="margin-left:10px;" title="aktuelle Nr wird neu geladen" onclick="loadLevelUI()">Reload</button>
-    </div>
-	<br>
 	<table id="suguru" tabindex="0"></table>
 	<br>
 	<span id="compfailtext"></span>
+  </div>
+  <div class="col">	
     <div id="inputbuttons">
+	   <br>
 	   <input type="button" id="1" value="1" onclick="faerbeinputbutton(1)">
 	   <input type="button" id="2" value="2" onclick="faerbeinputbutton(2)">
 	   <input type="button" id="3" value="3" onclick="faerbeinputbutton(3)">
@@ -85,6 +84,7 @@ dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setz
 	   <input type="button" id="8" value="8" onclick="faerbeinputbutton(8)">
 	   <input type="button" id="9" value="9" onclick="faerbeinputbutton(9)"><br>
 	</div>
+	<br>
 	<div id="newSuguru" style="display:none;">Neues Suguru (min 3x2, max 10x10)<br><br>
        <label>Breite: <input type="number" id="Breite" min="3" max="10" style="margin-bottom:5px" value=""></label><br> 
 	   <label>Höhe: <input type="number" id="Hoehe" min="2" max="10" style="margin-bottom:5px" value=""></label><br>
@@ -126,12 +126,21 @@ dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setz
 	 </div>
 	 <span id="info"></span>
 	 <br>
-	 <input type="button" id="newbutton" value="New Suguru" onclick="createnewSuguru()">
+	 <div id="solve">
+	   <button id="SF" title="Kleines Font bei Eingabe" onclick="changeSF()"> &#9998; </button>
+	   <button id="backButton" title="einen Schritt zurück" onclick="back()"><strong> &cularr; </strong></button><br><br>
+	   <button id="solveButton" title="Computer versucht, Rätsel zu lösen" onclick="solvequick()">Solve</button>
+	   <button style="margin-left:20px" id="stepButton" title="Computer löst Rätsel schrittweise" onclick="stepButtonclicked()">Step</button>
+	   <button id="reloadButton" style="margin-left:20px;" title="aktuelle Nr wird neu geladen" onclick="loadLevelUI()">Reload</button>
+    </div>
+	<br>
+	 <input type="button" id="newbutton" title="neue Problemstellung eingeben" value="New Suguru" onclick="createnewSuguru()"><br>
      <input type="button" id="downloadbutton" title="speichert die Rätsel von 'New' auf Ihren Computer" value="Download" onclick="download()">
 	 <input type="button" id="uploadbutton" title="ladet die vorher mit 'Download' gespeicherten Rätsel in 'New'" value="Upload" onclick="upload()">
 	 <input type="file" id="upload" accept=".txt" onchange="OnShowSelectedFile()" style="display:none;">
 	 <span id="uploadInfo"></span>
-
+  </div>
+</div>
 <p><span style="margin-right:60px"><a class="h" href="/spiele/sudoku-squiggly/">Zu Squiggly Sudoku</a></span>
 <a class="h" href="/spiele/sudoku-x/">Zu Sudoku X</a></p>
 
