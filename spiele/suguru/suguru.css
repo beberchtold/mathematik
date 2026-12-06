@@ -63,7 +63,7 @@ table#suguru td.mark {
 input[type=number] {width:1.8em;font-size:100%;}
 input[type="button"] {font-size:100%;min-width:2.5em;margin-right:8px;margin-bottom:8px;}
 input.infobut {font-size:90%}
-button {font-size:100%;border:1px solid;cursor:pointer;font-color:black;background-color:#E0FFFF}
+button {font-size:100%;border:1px solid;cursor:pointer;color:black;background-color:#E0FFFF}
 button[id="SF"] {width:2.5em;font-size:120%;vertical-align:middle}
 button[id="backButton"] {width:2.5em;font-size:120%;font-weight:bold;vertical-align:middle;margin-left:20px}
 select{width:5.3em;font-size:96%}
