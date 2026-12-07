@@ -67,12 +67,13 @@ dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setz
 	<label>Goto <input type="number" id="gotoNr" min="1" max="1000" value="" onchange="gotonr()"></label>
 	<br>	
 	<span id="wintext"></span>
-	<table id="suguru" tabindex="0"></table>
+	<table id="suguru" tabindex="0" role="presentation"></table>
 	<br>
   </div>
-  <div class="col">	
+  <div class="col">
+    <span id="Leerzeilen"></span>
+    <span id="message"></span>
     <div id="inputbuttons">
-	   <span id="Leerzeilen"></span>
 	   <input type="button" id="1" value="1" onclick="faerbeinputbutton(1)">
 	   <input type="button" id="2" value="2" onclick="faerbeinputbutton(2)">
 	   <input type="button" id="3" value="3" onclick="faerbeinputbutton(3)">
@@ -83,7 +84,6 @@ dem Lösungsalgorithmus allein nicht lösbar sind und daher mindestens eine Setz
 	   <input type="button" id="8" value="8" onclick="faerbeinputbutton(8)">
 	   <input type="button" id="9" value="9" onclick="faerbeinputbutton(9)"><br>
 	</div>
-	<br>
 	<div id="newSuguru" style="display:none;">Neues Suguru (min 3x2, max 10x10)<br><br>
        <label>Breite: <input type="number" id="Breite" min="3" max="10" style="margin-bottom:5px" value=""></label><br> 
 	   <label>Höhe: <input type="number" id="Hoehe" min="2" max="10" style="margin-bottom:5px" value=""></label><br>
