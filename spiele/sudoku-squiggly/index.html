@@ -10,10 +10,9 @@
 <title>Squiggly Sudoku (Freiform-Sudoku)</title>
 <link rel="stylesheet" href="/css/mathematik.css" type="text/css">
 <link rel="canonical" href="https://www.mathematik.ch/spiele/sudoku-squiggly/">
-<script src="sudoku_sq.4.0min.js"></script>
-<script src="problems_sq.3.8.2min.js"></script>
+<script src="sudoku_sqmin.js"></script>
+<script src="problems_sqmin.js"></script>
 <script src="input_output.js" defer></script>
-<script src="standard.js" defer></script>
 <script src="/script/infos.js" defer></script>
 <style>
 input[type="button"]{min-width:41px;margin:5px 10px 5px 0px}
@@ -42,8 +41,8 @@ span.mess {font-size:124%;font-weight:bold;margin-top:0.4em;white-space:pre}
 genau die Ziffern 1 bis 6 (bzw. 9) zu haben. Voreingestellt ist die Situation 6x6. 
 Mit Hilfe der Checkbox wählen Sie die Situation 9x9.<br>
 Sie können das angezeigte Problem lösen, mit <strong>Create</strong> durch den Computer ein neues Problem mit aktueller Boxstruktur 
-erzeugen lassen oder durch Wahl von 1 bis 9 aus 'Nr' ein gespeichertes Problem laden und dann lösen; 
-<strong>Nr 8 ist Standard-Sudoku</strong>.<br>
+erzeugen lassen oder durch Wahl von 1 bis 9 aus 'Nr' ein gespeichertes Problem laden und dann lösen. 
+<br>
 <strong>Solve</strong> versucht, eine Lösung der Stellung vom aktuellen Brett zu finden und bricht Ihren Lösungsversuch ab!<br>
 <strong>NeueBoxstruktur Comp</strong> lässt den Computer eine Zufallsstruktur erzeugen.<br>
 Mit Klick auf <strong>NeueBoxstruktur User</strong> können Sie eine eigene Struktur schaffen und so z.B. auch jede vorgegebene Problemstellung 
@@ -58,7 +57,7 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
 <div class="colgroup-2">
   <div class="col">
     <p><span id="message" class="mess"></span>
-	<label><select id="wahl" title="vordef. Probleme " onchange="problem(this[selectedIndex].index)">
+	<label><select id="wahl" title="vordef. Probleme " onchange="waehle(this[selectedIndex].index)">
         <option>Nr</option>
 	    <option>1</option>
         <option>2</option>
@@ -90,14 +89,11 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
 	    <input type="button" value="8" onclick="eingabe(8)">
 	    <input type="button" value="9" onclick="eingabe(9)">
 	  </span>
-	
    </ul>
    <div style="margin-top:14px;outline:1px solid;padding:0px 0px 3px 3px;">
 	<ul>  
 	  <li class="a"><label><input id="Show" type="checkbox" onclick="OnChangeCheckbox1(this)">Verfügbare Ziffern im akt. Feld:</label> <span id="Verf"></span>
-      
       <li class="a"><label><input id="Hilfe" type="checkbox" onclick="OnChangeCheckbox2(this)">Nicht mögliche Felder für Ziffer</label>
-	  
 	  <li><input id="H1" type="button" value="1" onclick="hilf(1)">
 	    <input id="H2" type="button" value="2" onclick="hilf(2)">
 	    <input id="H3" type="button" value="3" onclick="hilf(3)">
@@ -109,7 +105,6 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
 	    <input id="H8" type="button" value="8" onclick="hilf(8)">
 	    <input id="H9" type="button" value="9" onclick="hilf(9)">	
 	    </span>
-	  
 	</ul>
    </div>
   </div>
@@ -156,15 +151,14 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
         </select>
 	  </span>
 	<li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3(this)"><strong>Squiggly Sudoku: Situation 9x9</strong></label>
+    <li><label><input id="standard" type="checkbox" onclick="OnChangeCheckbox4(this)"><strong>Standardprobleme</strong></label>
    </ul>
   </div>
-  <br>
   <ul>
    <li><select id="dateien" title="Up- und Download Probleme in 'Neu'" onchange="dateihandling(this[selectedIndex].index)">
 	<option>Up- und Download 'Neu'</option>
 	<option>Upload in 'Neu'</option>
 	<option>Download von 'Neu'</option>
-	<option>Upload Standard-Probleme</option>
    </select>
    <a id="downloadLink" href="" download="NeueProbleme.txt" style="display:none;"></a>
    <input type="file" id="upload" accept=".txt" onchange="OnShowSelectedFile()" style="display:none;">
