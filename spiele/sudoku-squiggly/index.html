@@ -17,7 +17,7 @@
 <style>
 input[type="button"]{min-width:41px;margin:5px 10px 5px 0px}
 input.a[type="button"]{min-width:4.2em;margin-right:20px}
-select{min-width:3em;height:1.4em}
+select{height:1.4em}
 li.a{padding:2px 0px 2px 2px}
 canvas {width:100%;height:auto;min-width:308px;max-width:400px}
 a.h {display:inline-block;height:44px}
@@ -133,13 +133,11 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
   </ul>
   </div>
   <div id="bNBCle">
-   <ul>
-	<li><input type="button" value="NeueBoxstruktur User" onclick="erzeugeStruktur()" style="width:12em">
-   </ul>
+	<input type="button" value="NeueBoxstruktur User" onclick="erzeugeStruktur()">
   </div>
   <div id="chb3u4">
    <ul>
-	<li><input type="button" id="NBsC" value="NeueBoxstruktur Comp" onclick="comperzeugeStruktur()" style="width:12em;margin:8px 20px 8px 0px;">
+	<li><input type="button" id="NBsC" value="NeueBoxstruktur Comp" onclick="comperzeugeStruktur()" style="margin:8px 20px 8px 0px">
 	  <span id="prob6">
 	    <select id="probneu6" title="neu erzeugte Probleme" onchange="problemneu(this[selectedIndex].index)">
            <option>Neu</option>
@@ -152,18 +150,13 @@ Die neu entstandenen Probleme in 'Neu' können Sie auf Ihre HD downloaden und sp
 	  </span>
 	<li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3(this)"><strong>Squiggly Sudoku: Situation 9x9</strong></label>
     <li><label><input id="standard" type="checkbox" onclick="OnChangeCheckbox4(this)"><strong>Standardprobleme</strong></label>
+    <li><input type="button" id="uploadbutton" title="ladet die vorher mit 'Download' gespeicherten Rätsel in 'Neu'" value="Upload in Neu" onclick="upload()">
+      <input type="button" id="downloadbutton" title="speichert die Rätsel von 'Neu' auf Ihren Computer" value="Download von Neu" onclick="OnDownloadFile()" style="margin-left:15px">
+    <a id="downloadLink" href="" download="NeueProbleme.txt" style="display:none;"></a>
    </ul>
-  </div>
-  <ul>
-   <li><select id="dateien" title="Up- und Download Probleme in 'Neu'" onchange="dateihandling(this[selectedIndex].index)">
-	<option>Up- und Download 'Neu'</option>
-	<option>Upload in 'Neu'</option>
-	<option>Download von 'Neu'</option>
-   </select>
-   <a id="downloadLink" href="" download="NeueProbleme.txt" style="display:none;"></a>
    <input type="file" id="upload" accept=".txt" onchange="OnShowSelectedFile()" style="display:none;">
-  </ul>
-  <div id="uploadInfo" style="font-style:italic; color:red;"></div>
+   <div id="uploadInfo" style="font-style:italic; color:red;"></div>
+  </div>	
  </div>       
 </div>
 
