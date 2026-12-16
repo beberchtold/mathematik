@@ -49,7 +49,8 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 <div class="colgroup-2">
   <div class="col">
     <p><span id="message" class="mess"></span>
-	<label><select id="wahl" onchange="problem(this[selectedIndex].index)">
+	<label>
+	<select id="wahl" title="Wahl" onchange="problem(this[selectedIndex].index)">
         <option>Nr</option>
 	    <option>1</option>
         <option>2</option>
@@ -60,7 +61,8 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 	    <option>7</option>
 	    <option>8</option>
 	    <option>9</option>
-      </select></label></p>
+     </select>
+	 </label></p>
     <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div>
   
@@ -107,7 +109,7 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
       <input class="a" type="button" id="Sol" value="Solve " title="Computer versucht Lösung der aktuellen Stellung zu finden" onclick="solvebutton()">
     <li><input class="a" type="button" value="Create  " title="Computer versucht neue Problemstellung zu erzeugen" onclick="docreate()">
       <input class="a" type="button" value="Create User" title="User kann neue Problemstellung eingeben" onclick="initPuzzle()">
-    <li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3 (this)"><strong>Sudoku X: Situation 9x9</strong></label>
+    <li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3 (this)"><strong> Situation 9x9</strong></label>
 	</ul>
   </div>       
 </div>
