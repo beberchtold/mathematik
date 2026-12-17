@@ -11,6 +11,7 @@
 <LINK REL="stylesheet" HREF="/css/mathematik.css" TYPE="text/css">
 <script src="sudoku_xmin.js"></script>
 <script src="problems_xmin.js"></script>
+<script src="input_outputmin.js" defer></script>
 <script src="/script/infos.js" defer></script>
 <style>
 input[type="button"]{min-width:41px;margin:5px 10px 5px 0px}
@@ -41,6 +42,7 @@ Mit Hilfe der Checkbox wählen Sie Situation 9x9.<br>
 Durch Wahl von 1 bis 9 aus dem Auswahlfeld 'Nr' lässt sich ein gespeichertes Problem laden.<br>
 Sie können das angezeigte Problem lösen, mit <strong>Create</strong> durch den Computer ein neues Problem 
 erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung eingeben.<br>
+Die neu entstandenen Probleme können Sie auf Ihre HD downloaden und später wieder laden.<br>
 
 <input type="button" value="Weitere Info" style="margin-right:30px" onclick="infos('infos.html','Infofenster',400,600)">
 <input type="button" value="Strategien " onclick="infos('strategie.html','Strategiefenster',400,600)">
@@ -63,6 +65,7 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 	    <option>9</option>
      </select>
 	 </label></p>
+	 <span id="message1"></span>
     <canvas id="myCanvas" width="400" height="400">Ihr Browser kann kein Canvas!</canvas>
   </div>
   
@@ -82,7 +85,6 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 	<input id="8" type="button" value="8" onclick="eingabe(8)">
 	<input id="9" type="button" value="9" onclick="eingabe(9)">
 	</span>
-	
    </ul>
 	<div style="margin-top:14px;outline:1px solid;padding:0px 0px 3px 3px;">
 	<ul>  
@@ -103,14 +105,33 @@ erzeugen lassen oder mit <strong>Create User</strong> eine neue Problemstellung 
 	</ul>
 	</div>	
   </div>
+   <span id="messageBox"></span>
+   <span id="saveaktprob" style="display:none">
+	<input type="button" value="Save Prob in Neu" onclick="usersaveneu()" style="margin-top:10px;margin-bottom:10px;">
+   </span>
     <ul>
     <li><input class="a" type="button" value="Save " title="speichert aktuelle Stellung" onclick="save_user()">
       <input class="a" type="button" id="Loa" value="Load " title="ladet die mit Save gespeicherte Stellung" onclick="load_user()">
       <input class="a" type="button" id="Sol" value="Solve " title="Computer versucht Lösung der aktuellen Stellung zu finden" onclick="solvebutton()">
     <li><input class="a" type="button" value="Create  " title="Computer versucht neue Problemstellung zu erzeugen" onclick="docreate()">
-      <input class="a" type="button" value="Create User" title="User kann neue Problemstellung eingeben" onclick="initPuzzle()">
-    <li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3 (this)"><strong> Situation 9x9</strong></label>
-	</ul>
+      <input class="a" type="button" value="Create User" title="User kann neue Problemstellung eingeben" onclick="createuser()">
+    <span id="prob6">
+	<select id="probneu6" title="neu erzeugte Probleme" onchange="problemneu(this[selectedIndex].index)">
+        <option>Neu</option>
+    </select>
+	</span>
+	<span id="prob9" style="display:none">
+	<select id="probneu9" onchange="problemneu(this[selectedIndex].index)">
+        <option>Neu</option>
+    </select>
+	</span>
+	<li><label><input id="9x9" type="checkbox" onclick="OnChangeCheckbox3 (this)"><strong> Situation 9x9</strong></label>
+	<li><input type="button" id="uploadbutton" title="ladet die vorher mit 'Download' gespeicherten Rätsel in 'Neu'" value="Upload in Neu" onclick="upload()">
+      <input type="button" id="downloadbutton" title="speichert die Rätsel von 'Neu' auf Ihren Computer" value="Download von Neu" onclick="OnDownloadFile()" style="margin-left:15px">
+    <a id="downloadLink" href="" download="NeueProblemeX.txt" style="display:none;"></a>
+   </ul>
+   <input type="file" id="upload" accept=".txt" onchange="OnShowSelectedFile()" style="display:none;">
+   <div id="uploadInfo" style="font-style:italic; color:red;"></div>
   </div>       
 </div>
 
