@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="text-scale" content="scale">
 <title>Sudoku X (Diagonal-Sudoku)</title>
-<meta NAME="Description" CONTENT="Spiel Sudoku X mit JavaScript: Generator und Solver, Speichermöglichkeit der Rätsel">
+<meta NAME="Description" CONTENT="Spiel Sudoku X mit JavaScript: Generator und Solver, Eindeutigkeit prüfen, Speichermöglichkeit der Rätsel">
 <meta name="Keywords" content="Spiel online,Nonomino,Hexomino,Sudoku,SudokuX,Sudoku X,Lösen,Erzeugen,create,solve">
 <meta name="author" content="B.Berchtold">
 <LINK REL="stylesheet" HREF="/css/mathematik.css" TYPE="text/css">
@@ -105,6 +105,12 @@ Die neu entstandenen Probleme können Sie auf Ihre HD downloaden und später wie
 	</div>	
   </div>
    <span id="messageBox"></span>
+
+  <span id="testeind" style="margin-top:10px;margin-bottom:10px;display:none">
+	<input type="button" value="Test:Eindeutig?" onclick="dotest()" style="margin-right:15px">
+  </span>
+  <span id="Resultat"></span>
+
    <span id="saveaktprob" style="display:none">
 	<input type="button" value="Save Prob in Neu" onclick="usersaveneu()" style="margin-top:10px;margin-bottom:10px;">
    </span>
