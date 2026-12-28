@@ -60,6 +60,11 @@ table#suguru td.trial {
 	background-repeat: no-repeat;
 	background-position:center;
 }
+table#suguru td.lock {
+	background-image:url(whitelock.png);
+	background-repeat: no-repeat;
+	background-position:center;
+}
 table#suguru td.mark {
 	opacity:0.5;
 	font-weight:bold;
