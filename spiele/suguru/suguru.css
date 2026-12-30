@@ -58,7 +58,6 @@ table#suguru td.activewhite {
 table#suguru td.trial {
 	background-image:url(white.gif);
 	background-repeat: no-repeat;
-	background-position:center;
 }
 table#suguru td.lock {
 	background-image:url(whitelock.png);
