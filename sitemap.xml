@@ -82,6 +82,15 @@
         <loc>https://www.mathematik.ch/anwendungenmath/diffgl/</loc>
     </url>
     <url>
+        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/DGL_1Ordnung.pdf</loc>
+    </url>
+    <url>
+        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/DGL_2Ordnung.pdf</loc>
+    </url>
+    <url>
+        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/Differentialgleichungen.pdf</loc>
+    </url>
+    <url>
         <loc>https://www.mathematik.ch/anwendungenmath/einseitigeAbleitung/</loc>
     </url>
     <url>
@@ -150,6 +159,9 @@
     <url>
         <loc>https://www.mathematik.ch/anwendungenmath/numint/</loc>
     </url>
+	<url>
+        <loc>https://www.mathematik.ch/anwendungenmath/numint/NumerischeIntegration.pdf</loc>
+    </url>
     <url>
         <loc>https://www.mathematik.ch/anwendungenmath/pento/</loc>
     </url>
@@ -212,18 +224,6 @@
     </url>
     <url>
         <loc>https://www.mathematik.ch/anwendungenmath/Korrelation_Regression/Regression_Korrelation.pdf</loc>
-    </url>
-    <url>
-        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/DGL_1Ordnung.pdf</loc>
-    </url>
-    <url>
-        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/DGL_2Ordnung.pdf</loc>
-    </url>
-    <url>
-        <loc>https://www.mathematik.ch/anwendungenmath/diffgl/Differentialgleichungen.pdf</loc>
-    </url>
-    <url>
-        <loc>https://www.mathematik.ch/anwendungenmath/numint/NumerischeIntegration.pdf</loc>
     </url>	
     <url>
         <loc>https://www.mathematik.ch/geschichte/</loc>
